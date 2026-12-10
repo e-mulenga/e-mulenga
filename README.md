@@ -18,7 +18,7 @@ Passionate about designing secure, scalable, resilient, and automated cloud plat
 
 My GitHub portfolio demonstrates enterprise-grade architectural patterns and real-world cloud engineering practices through projects focused on:
 
-- AWS and GCP Architecture & Enterprise Landing Zones
+- AWS & GCP Architecture & Enterprise Landing Zones
 - Cloud Security & IAM Governance
 - Terraform & Infrastructure as Code
 - DevSecOps & Automation
@@ -36,16 +36,16 @@ I believe that security, automation, and governance should be foundational compo
 The AWS and GCP Enterprise Landing Zone repositories serve as the foundational platform layer for all cloud solutions within this portfolio.
 
 Key capabilities include:
-•	Multi-Account / Multi-Project Governance
-•	IAM & Identity Controls
-•	Cloud Security Controls
-•	Centralized Logging & Monitoring
-•	Backup & Disaster Recovery
-•	Observability
-•	Compliance & Governance
-•	Reusable Terraform Modules
-•   Platform Engineering Services
-•	Shared Networking & Connectivity
+
+- Multi-Account & Multi-Project Governance
+- Shared Networking & Connectivity
+- IAM & Identity Controls
+- Cloud Security Controls
+- Centralized Logging & Monitoring
+- Backup, Disaster Recovery & Observability
+- Compliance & Governance
+- Reusable Terraform Modules
+- Platform Engineering Services
 
 All downstream repositories consume Landing Zone outputs rather than duplicating foundational infrastructure, demonstrating enterprise platform engineering, shared-services architecture, and multi-cloud operating model best practices
 
@@ -85,10 +85,9 @@ These repositories demonstrate how AWS and GCP services can be used to solve rea
 - Security Hub
 - GuardDuty
 - CloudTrail
-- Security Operations
+- Security Operations & Automation
 - Threat Detection
 - Compliance & Governance
-- Security Automation
 
 ## Infrastructure as Code
 
@@ -264,7 +263,18 @@ The architecture follows a shared-services model, with all solutions consuming r
 
 # Areas of Interest
 
-Cloud Architecture • Platform Engineering • Cloud Security • AWS • Google Cloud • Terraform • DevSecOps • Kubernetes • Infrastructure as Code • IAM Governance • Multi-Cloud Governance • Landing Zones • Security Operations • Observability • Compliance
+- Cloud Architecture
+- Platform Engineering
+- Cloud Security
+- Terraform & Infrastructure as Code
+- DevSecOps
+- Kubernetes
+- IAM Governance
+- Multi-Cloud Governance
+- Landing Zones
+- Security Operations
+- Observability 
+- Compliance
 
 ---
 
