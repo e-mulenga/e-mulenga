@@ -2,9 +2,9 @@
 
 ## Cloud Infrastructure & Security Professional | Multi-Cloud Architecture | Platform Engineering
 
-Designing secure, scalable, and automated cloud platforms aligned with the AWS Well-Architected Framework.
+Designing secure, scalable, and automated cloud platforms aligned with the AWS and GCP Well-Architected Framework.
 
-AWS • Cloud Security • Terraform • DevSecOps • Platform Engineering • IAM Governance • Multi-Cloud
+AWS • GCP • Cloud Security • Terraform • DevSecOps • Platform Engineering • IAM Governance • Multi-Cloud
 
 > "Security is not a product, but a process. Automation is how you scale it."
 
@@ -18,7 +18,7 @@ Passionate about designing secure, scalable, resilient, and automated cloud plat
 
 My GitHub portfolio demonstrates enterprise-grade architectural patterns and real-world cloud engineering practices through projects focused on:
 
-- AWS Architecture & Enterprise Landing Zones
+- AWS and GCP Architecture & Enterprise Landing Zones
 - Cloud Security & IAM Governance
 - Terraform & Infrastructure as Code
 - DevSecOps & Automation
@@ -63,7 +63,7 @@ The portfolio demonstrates enterprise architecture, platform engineering, cloud 
 
 # Cloud Architecture Case Studies
 
-These repositories demonstrate how AWS services can be used to solve real-world business and technical challenges using secure, scalable, highly available, and cost-optimized architectures.
+These repositories demonstrate how AWS and GCP services can be used to solve real-world business and technical challenges using secure, scalable, highly available, and cost-optimized architectures.
 
 ---
 
@@ -133,10 +133,17 @@ These repositories demonstrate how AWS services can be used to solve real-world 
 
 ## Security
 
+**AWS:**
 ![AWS Security Hub](https://img.shields.io/badge/Security_Hub-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![GuardDuty](https://img.shields.io/badge/GuardDuty-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![KMS](https://img.shields.io/badge/AWS_KMS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![IAM](https://img.shields.io/badge/IAM-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+**GCP:**
+![Security Command Center](https://img.shields.io/badge/Security_Command_Center-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Cloud KMS](https://img.shields.io/badge/Cloud_KMS-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Cloud IAM](https://img.shields.io/badge/Cloud_IAM-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Secret Manager](https://img.shields.io/badge/Secret_Manager-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 ---
 
@@ -247,7 +254,7 @@ The portfolio demonstrates practical implementation of:
 
 ✅ Disaster Recovery
 
-✅ AWS Well-Architected Design
+✅ AWS and GCP Well-Architected Design
 
 ✅ Cost Optimization
 
