@@ -1,6 +1,6 @@
 # Hi, I'm Emmanuel Mulenga 👋
 
-## Cloud Infrastructure & Security Professional | AWS, GCP, Azure Architecture | Platform Engineering
+## Cloud Infrastructure & Security Professional | Multi-Cloud Architecture | Platform Engineering
 
 Designing secure, scalable, and automated cloud platforms aligned with the AWS Well-Architected Framework.
 
@@ -33,10 +33,10 @@ I believe that security, automation, and governance should be foundational compo
 
 # Enterprise Platform Strategy
 
-The AWS Enterprise Landing Zone is the authoritative platform repository and serves as the shared services foundation for all cloud solutions within this portfolio.
+The AWS and GCP Enterprise Landing Zone repositories serve as the foundational platform layer for all cloud solutions within this portfolio.
 
 Key capabilities include:
-•	Multi-Account Governance
+•	Multi-Account / Multi-Project Governance
 •	IAM & Identity Controls
 •	Cloud Security Controls
 •	Centralized Logging & Monitoring
@@ -44,19 +44,20 @@ Key capabilities include:
 •	Observability
 •	Compliance & Governance
 •	Reusable Terraform Modules
-•	Shared Platform Services
+•   Platform Engineering Services
+•	Shared Networking & Connectivity
 
-All repositories are being refactored to consume Landing Zone outputs rather than creating duplicate infrastructure, demonstrating enterprise platform engineering and shared services architecture.
+All downstream repositories consume Landing Zone outputs rather than duplicating foundational infrastructure, demonstrating enterprise platform engineering, shared-services architecture, and multi-cloud operating model best practices
 
 ---
 
 # Enterprise Cloud Platform Ecosystem
 
-This portfolio is built around a centralized AWS Enterprise Landing Zone that serves as the foundational cloud platform for all downstream solutions.
+This portfolio is built around centralized AWS and GCP Enterprise Landing Zones that act as the foundation for all downstream cloud workloads.
 
-The Landing Zone provides shared governance, IAM, security controls, networking, observability, logging, monitoring, backup, and platform services that are consumed by dependent repositories using Terraform remote state and Infrastructure as Code patterns.
+The Landing Zones provide shared governance, identity, networking, observability, logging, monitoring, compliance controls, backup services, and platform capabilities consumed through Terraform-based Infrastructure as Code patterns.
 
-The portfolio demonstrates enterprise architecture, platform engineering, cloud security, DevSecOps, operational resilience, governance, and AWS Well-Architected Framework principles similar to those used in large-scale production cloud environments.
+The portfolio demonstrates enterprise architecture, platform engineering, cloud security, DevSecOps, operational resilience, multi-cloud governance, and Well-Architected Framework principles similar to those used in large-scale production cloud environments.
 
 ---
 
@@ -68,15 +69,15 @@ These repositories demonstrate how AWS services can be used to solve real-world 
 
 # Featured Technical Focus Areas
 
-## Cloud Architecture
+## Multi-Cloud Architecture
 
-- AWS Well-Architected Framework
-- Enterprise Landing Zones
-- Multi-Account Strategy
-- High Availability
-- Disaster Recovery
-- Scalability
-- Cost Optimization
+- AWS Enterprise Landing Zone
+- GCP Enterprise Landing Zone
+- Shared Services Architecture
+- Multi-Cloud Governance
+- Identity Federation
+- Security Architecture
+- Platform Standardization
 
 ## Cloud Security
 
@@ -256,7 +257,7 @@ The architecture follows a shared-services model, with all solutions consuming r
 
 # Areas of Interest
 
-Cloud Architecture • Cloud Security • AWS • Terraform • DevSecOps • Platform Engineering • Kubernetes • Infrastructure as Code • IAM Governance • Security Operations • Landing Zones • Observability • Compliance • Multi-Cloud Architecture
+Cloud Architecture • Platform Engineering • Cloud Security • AWS • Google Cloud • Terraform • DevSecOps • Kubernetes • Infrastructure as Code • IAM Governance • Multi-Cloud Governance • Landing Zones • Security Operations • Observability • Compliance
 
 ---
 
