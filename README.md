@@ -16,7 +16,7 @@ Cloud Infrastructure, and Security Professional with 15+ years of enterprise IT 
 
 Passionate about designing secure, scalable, resilient, and automated cloud platforms that enable organisations to adopt cloud technologies with confidence while maintaining strong security, compliance, and governance controls.
 
-My GitHub portfolio demonstrates enterprise-grade architectural patterns and real-world cloud engineering practices through projects focused on:
+My GitHub portfolio demonstrates enterprise-scale multi-cloud architectural patterns and real-world cloud engineering practices through projects focused on:
 
 - AWS & GCP Architecture & Enterprise Landing Zones
 - Cloud Security & IAM Governance
@@ -61,6 +61,25 @@ The portfolio demonstrates enterprise architecture, platform engineering, cloud 
 
 ---
 
+# Multi-Cloud Trust Federation
+
+The portfolio includes an AWS–GCP Multi-Cloud Trust Federation architecture that enables secure workload-to-workload communication across cloud providers using short-lived federated identities.
+
+Key capabilities:
+
+-	Cross-cloud identity federation
+-	OIDC and Workload Identity Federation
+-	Zero static credentials
+-	Shared governance model
+-	Multi-cloud disaster recovery
+-	Enterprise security controls
+-	Shared services architecture
+-	Cross-cloud automation
+
+This architecture demonstrates how large enterprises can securely connect cloud ecosystems while maintaining operational independence and governance controls.
+
+---
+
 # Cloud Architecture Case Studies
 
 These repositories demonstrate how AWS and GCP services can be used to solve real-world business and technical challenges using secure, scalable, highly available, and cost-optimized architectures.
@@ -71,13 +90,16 @@ These repositories demonstrate how AWS and GCP services can be used to solve rea
 
 ## Multi-Cloud Architecture
 
-- AWS Enterprise Landing Zone
-- GCP Enterprise Landing Zone
-- Shared Services Architecture
-- Multi-Cloud Governance
-- Identity Federation
-- Security Architecture
-- Platform Standardization
+-	AWS Enterprise Landing Zone
+-	GCP Enterprise Landing Zone
+-	AWS-GCP Multi-Cloud Trust Federation
+-	Shared Services Architecture
+-	Federated Identity & Access Management
+-	Multi-Cloud Governance
+-	Security Architecture
+-	Operational Resilience
+-	Disaster Recovery
+-	Platform Standardization
 
 ## Cloud Security
 
